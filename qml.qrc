@@ -1,0 +1,36 @@
+<!DOCTYPE RCC>
+<RCC>
+    <qresource prefix="/qml">
+        <!-- Main Application Window -->
+        <file alias="AppWindow.qml">src/qml/AppWindow.qml</file>
+
+        <!-- Theme System (必须在 theme/ 子目录下) -->
+        <file alias="theme/ThemeManager.qml">src/qml/theme/ThemeManager.qml</file>
+
+        <!-- Pages (必须在 pages/ 子目录下) -->
+        <file alias="pages/HomePage.qml">src/qml/pages/HomePage.qml</file>
+        <file alias="pages/LibraryPage.qml">src/qml/pages/LibraryPage.qml</file>
+        <file alias="pages/PlaylistPage.qml">src/qml/pages/PlaylistPage.qml</file>
+        <file alias="pages/SettingsPage.qml">src/qml/pages/SettingsPage.qml</file>
+        <file alias="pages/AIAssistantPage.qml">src/qml/pages/AIAssistantPage.qml</file>
+        <file alias="pages/AlbumPage.qml">src/qml/pages/AlbumPage.qml</file>
+
+        <!-- Widgets (必须在 widgets/ 子目录下) -->
+        <file alias="widgets/BottomPlayerBar.qml">src/qml/widgets/BottomPlayerBar.qml</file>
+        <file alias="widgets/LeftNavigationPane.qml">src/qml/widgets/LeftNavigationPane.qml</file>
+
+        <!-- Components (必须在 components/ 子目录下) -->
+        <file alias="components/MusicCard.qml">src/qml/components/MusicCard.qml</file>
+        <file alias="components/SearchBar.qml">src/qml/components/SearchBar.qml</file>
+        <file alias="components/SongListItemDelegate.qml">src/qml/components/SongListItemDelegate.qml</file>
+        <file alias="components/RecommendationCardDelegate.qml">src/qml/components/RecommendationCardDelegate.qml</file>
+        <file alias="components/RecentSongListItemDelegate.qml">src/qml/components/RecentSongListItemDelegate.qml</file>
+        <file alias="components/CollapsiblePanel.qml">src/qml/components/CollapsiblePanel.qml</file>
+        <file alias="components/Chip.qml">src/qml/components/Chip.qml</file>
+
+        <!-- Images (必须在 images/ 子目录下) -->
+        <file alias="images/default-cover.png">resources/images/default-cover.png</file>
+        <file alias="images/default-album.png">resources/images/default-album.png</file>
+        <file alias="images/default-playlist.png">resources/images/default-playlist.png</file>
+    </qresource>
+</RCC>

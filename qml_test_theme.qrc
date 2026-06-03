@@ -1,0 +1,7 @@
+<!DOCTYPE RCC>
+<RCC>
+    <qresource prefix="/qml">
+        <file alias="AppWindow_TestTheme.qml">src/qml/AppWindow_TestTheme.qml</file>
+        <file alias="theme/ThemeManager.qml">src/qml/theme/ThemeManager.qml</file>
+    </qresource>
+</RCC>

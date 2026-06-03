@@ -1,0 +1,7 @@
+<!DOCTYPE RCC>
+<RCC>
+    <qresource prefix="/qml">
+        <!-- Minimal Diagnostic Test -->
+        <file alias="DiagnosticTest.qml">src/qml/DiagnosticTest.qml</file>
+    </qresource>
+</RCC>

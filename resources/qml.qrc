@@ -1,0 +1,14 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/AppWindow.qml</file>
+        <file>components/Sidebar.qml</file>
+        <file>components/PlayerBar.qml</file>
+        <file>pages/DiscoverPage.qml</file>
+        <file>pages/LibraryPage.qml</file>
+        <file>pages/PlaylistPage.qml</file>
+        <file>pages/LyricsPage.qml</file>
+        <file>pages/SettingsPage.qml</file>
+    </qresource>
+</RCC>
